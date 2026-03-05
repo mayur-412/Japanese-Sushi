@@ -114,15 +114,15 @@ header nav ul li a.nav-link:hover {
     background: #e59090 !important;
 }
 
-.carousel-control-prev-icon {
+.carousel-control-prev {
     position: absolute;
-    bottom: -70px;
+    top: -70px;
     left: 30px;
 }
 
-.carousel-control-next-icon {
+.carousel-control-next {
     position: absolute;
-    left: -929px;
+    left: 90px;
     bottom: -70px;
 }
 
@@ -771,11 +771,14 @@ input:focus {
         margin: 0 auto;
     }
 
-    .navbar-toggler {
-        position: absolute;
-        top: -40px;
-        left: 10px;
-    }
+.navbar-toggler {
+    position: absolute;
+    top: -35px;
+    left: -10px;
+}
+nav.navbar.navbar-expand-md {
+    padding: 0;
+}
 
     li.ms-5,
     .nav-item {
@@ -922,7 +925,7 @@ input:focus {
 @media (max-width: 479px) {
 
     .logo {
-        padding-left: 40px;
+        padding-left: 20px;
     }
 
     .top-bg h1 {
