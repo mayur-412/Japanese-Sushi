@@ -8,11 +8,12 @@
       <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
       <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
       <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+      <link rel="stylesheet" type="text/css" href="css/animate.min.css">
       <link rel="stylesheet" type="text/css" href="css/style.css">
    </head>
    <body>
       <!--  header-section style start -->
-      <header class="container-fluid py-3">
+      <header class="container-fluid py-3 animatable animate__fadeInUp">
          <div class="container">
             <div class="d-table">
                <div class="d-md-table-cell logo">
@@ -54,54 +55,26 @@
       </header>
       <!--  header-section style end -->
       <!--  banner-section start  -->
-      <section class="container-fluid banner-section">
+      <section class="container-fluid banner-section animatable animate__fadeInUp animate__delay-2s">
          <div class="container">
-            <div id="carouselExample" class="carousel slide">
-               <div class="carousel-inner">
-                  <div class="carousel-item active">
-                     <div class="top-bg">
-                        <h1 class="text-white fw-bold">Sushi Cute</h1>
-                        <p class="mt-5 fw-normal text-white">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. </p>
-                        <a href="#" title="Order Now" class="mt-4 text-white fw-bold d-inline-block px-5 py-2 text-uppercase">Order Now</a>
-                     </div>
-                  </div>
-                  <div class="carousel-item">
-                     <div class="top-bg">
-                        <h1 class="text-white fw-bold">Sushi Cute</h1>
-                        <p class="mt-5 fw-normal text-white">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. </p>
-                        <a href="#" title="Order Now" class="mt-4 text-white fw-bold d-inline-block px-5 py-2 text-uppercase">Order Now</a>
-                     </div>
-                  </div>
-                  <div class="carousel-item">
-                     <div class="top-bg">
-                        <h1 class="text-white fw-bold">Sushi Cute</h1>
-                        <p class="mt-5 fw-normal text-white">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. </p>
-                        <a href="#" title="Order Now" class="mt-4 text-white fw-bold d-inline-block px-5 py-2 text-uppercase">Order Now</a>
-                     </div>
-                  </div>
-               </div>
-               <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
-               <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-               <span class="visually-hidden">Previous</span>
-               </button>
-               <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
-               <span class="carousel-control-next-icon" aria-hidden="true"></span>
-               <span class="visually-hidden">Next</span>
-               </button>
+            <div class="top-bg">
+               <h1 class="text-white fw-bold">Sushi Cute</h1>
+               <p class="mt-5 fw-normal text-white">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. </p>
+               <a href="#" title="Order Now" class="mt-4 text-white fw-bold d-inline-block px-5 py-2 text-uppercase">Order Now</a>
             </div>
          </div>
       </section>
       <!--  banner-section end  -->
       <!--  first-section start -->
-      <section class="container-fluid first-section bg-white">
+      <section class="container-fluid first-section bg-white animatable animate__fadeInUp">
          <div class="container">
             <div class="row align-items-center">
-               <div class="bg-left col-md-6">
+               <div class="bg-left col-md-6 animatable animate__fadeInLeft animate__delay-2s">
                   <div class="bg-img">
                      <img src="images/bg-2.jpg" alt="">
                   </div>
                </div>
-               <div class="bg-right col-md-6">
+               <div class="bg-right col-md-6 animatable animate__fadeInRight animate__delay-3s">
                   <h2 class="fw-bold">Oriental Sushi</h2>
                   <p class="mt-5 fw-normal">Lorem ipsum dolor sit amet, consecte-tur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. </p>
                   <a href="#" title="Order Now" class="mt-5 text-white fw-bold d-inline-block px-5 py-2 text-uppercase">Order Now</a>				
@@ -113,11 +86,11 @@
       <!--  secound-section start -->
       <section class="container-fluid secound-section">
          <div class="container">
-            <div class="bg-right">
+            <div class="bg-right animatable animate__fadeInDown">
                <h2 class="text-center text-white fw-bold">Special Menu</h2>
             </div>
             <div class="row align-items-center">
-               <div class="col-md-4 box text-center">
+               <div class="col-md-4 box text-center animatable animate__fadeInLeft animate__delay-3s">
                   <div class="box-img">
                      <img src="images/box-1.jpg" alt="">
                   </div>
@@ -126,7 +99,7 @@
                      <p class="text-white d-inline-block mt-4 fw-normal">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
                   </div>
                </div>
-               <div class="col-md-4 box text-center">
+               <div class="col-md-4 box text-center animatable animate__fadeInUp animate__delay-4s">
                   <div class="box-img">
                      <img src="images/box-2.jpg" alt="">
                   </div>
@@ -135,7 +108,7 @@
                      <p class="text-white d-inline-block mt-4 fw-normal">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
                   </div>
                </div>
-               <div class="col-md-4 box text-center">
+               <div class="col-md-4 box text-center animatable animate__fadeInRight animate__delay-5s">
                   <div class="box-img">
                      <img src="images/box-3.jpg" alt="">
                   </div>
@@ -149,7 +122,7 @@
       </section>
       <!--  secound-section end -->
       <!--  third-section start -->
-      <section class="container-fluid third-section">
+      <section class="container-fluid third-section animatable animate__fadeInUp">
          <div class="container">
             <div class="bg-right text-center">
                <h2 class="fw-bold">Statistics</h2>
@@ -191,16 +164,16 @@
       </section>
       <!--  third-section end -->
       <!--  four-section start -->
-      <section class="container-fluid four-section">
+      <section class="container-fluid four-section animatable animate__fadeInUp">
          <div class="container">
             <div class="container">
                <div class="row align-items-center">
-                  <div class="bg-right col-md-6">
+                  <div class="bg-right col-md-6 animatable animate__fadeInLeft animate__delay-2s">
                      <h2 class="fw-bold text-white">Oriental Sushi</h2>
                      <p class="text-white mt-5 fw-normal">Lorem ipsum dolor sit amet, consecte-tur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. </p>
                      <a href="#" title="Order Now" class="text-white mt-5 text-white fw-bold d-inline-block px-5 py-2 text-uppercase">Order Now</a>				
                   </div>
-                  <div class="bg-left col-md-6">
+                  <div class="bg-left col-md-6 animatable animate__fadeInRight animate__delay-3s">
                      <div class="bg-img">
                         <img src="images/bg-3.jpg" alt="">
                      </div>
@@ -211,7 +184,7 @@
       </section>
       <!--  four-section end -->
       <!--  five-section start -->
-      <section class="container-fluid five-section text-center">
+      <section class="container-fluid five-section text-center animatable animate__fadeInUp">
          <div class="container">
             <div class="middle-top">
                <div class="mid-img">
@@ -226,7 +199,7 @@
       </section>
       <!--  five-section end -->
       <!--  last-section start -->
-      <section class="container-fluid last-section text-center">
+      <section class="container-fluid last-section text-center animatable animate__fadeInUp">
          <div class="container">
             <div class="last-content">
                <h2 class="fw-bold">Your Sushi Here</h2>
@@ -250,7 +223,7 @@
       </section>
       <!--  last-section end -->
       <!--  footer-section start -->
-      <footer class="container-fluid footer-section">
+      <footer class="container-fluid footer-section animatable animate__fadeInUp">
          <div class="container">
             <div class="d-flex justify-content-between">
                <div class="footer">
